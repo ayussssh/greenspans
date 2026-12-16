@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rotaract Club of Thane Greenspans | Rotaract District 3142</title>
+<meta name="description" content="Rotaract Club of Thane Greenspans: young people in Thane serving the community, growing as leaders and making friends along the way. Part of Rotaract District 3142.">
+<meta name="theme-color" content="#0b3b2a">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rotaract Club of Thane Greenspans">
+<meta property="og:description" content="Young people serving the city we call home, one project and one friendship at a time.">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500..800&display=swap">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add("js")</script>
+<script src="data.js" defer></script>
+<script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container">
+    <div class="nav-bar">
+      <a href="#top" class="brand" aria-label="Rotaract Club of Thane Greenspans, back to top">
+        <img class="brand-logo" src="images/logo-black.png" width="809" height="389" alt="Rotaract Club of Thane Greenspans">
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><span></span><span></span><span></span></button>
+      <nav id="nav" class="nav" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#team">Team</a>
+        <a href="#contact">Contact</a>
+        <a href="#join" class="btn btn-lime btn-sm">Join us</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div class="hero-panel">
+        <span class="sticker">Rotaract District 3142</span>
+        <h1 id="hero-title"><span class="h1-small">Rotaract Club of</span> Thane <span class="lime">Greenspans</span></h1>
+        <p class="hero-lead">Young people serving the city we call home, one project and one friendship at a time.</p>
+        <div class="hero-cta">
+          <a class="btn btn-lime" href="#join">Join the club</a>
+          <a class="btn btn-white" href="#projects">See our work</a>
+        </div>
+      </div>
+      <figure class="hero-photo">
+        <div class="hero-frame" data-hero></div>
+        <span class="sticker sticker-white s-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Thane, Maharashtra</span>
+        <span class="sticker sticker-round s-year"><small>Club year</small><span data-club="rotaryYear"></span></span>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <span class="tag">About us</span>
+          <h2>Rooted in Thane. <mark>Growing together.</mark></h2>
+          <p>We are the Rotaract Club of Thane Greenspans, a community of young people who come together to serve our city, grow as leaders and have a good time doing it. We are part of Rotaract District 3142 and the worldwide Rotary family.</p>
+          <p>Rotaract is open to everyone aged 18 and above. Our members plan and run community projects, build professional and leadership skills through workshops and district events, and make friendships that last well beyond the club year.</p>
+        </div>
+        <aside class="facts-card reveal" aria-label="Club at a glance">
+          <h3>Club at a glance</h3>
+          <dl>
+            <div><dt>Chartered</dt><dd data-club="chartered"></dd></div>
+            <div><dt>Sponsored by</dt><dd data-club="sponsor"></dd></div>
+            <div><dt>District</dt><dd>Rotaract District 3142</dd></div>
+            <div><dt><span data-president-label>President</span>, <span data-club="rotaryYear"></span></dt><dd data-club="president"></dd></div>
+          </dl>
+          <dl class="hangout-note">
+            <span class="tape" aria-hidden="true"></span>
+            <div class="hn-row">
+              <span class="hn-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/><path d="m9 15 2 2 4-4"/></svg></span>
+              <div><dt>When we hang out</dt><dd data-club="meetings"></dd></div>
+            </div>
+            <div class="hn-row">
+              <span class="hn-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+              <div><dt>Where you'll find us</dt><dd><span data-club="venue"></span> <a class="hn-map" data-href="map" target="_blank" rel="noopener">Open in Maps →</a></dd></div>
+            </div>
+          </dl>
+        </aside>
+      </div>
+
+      <div class="notes">
+        <article class="note reveal">
+          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.2a5 5 0 0 1 5 4.8"/></svg></span>
+          <h3>Show up</h3>
+          <p>Meetings, socials and sports with people who quickly become friends.</p>
+        </article>
+        <article class="note reveal">
+          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></span>
+          <h3>Pitch in</h3>
+          <p>Hands-on projects for the people and places of Thane.</p>
+        </article>
+        <article class="note reveal">
+          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V11"/><path d="M12 11C12 7 9 4.5 4.5 4.5 4.5 9 7.5 11 12 11z"/><path d="M12 14c0-3.5 2.6-6 7.5-6 0 4-2.8 6-7.5 6z"/></svg></span>
+          <h3>Grow</h3>
+          <p>Run an event, chair a project, take a board role. Learn by doing.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section projects">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="tag">Projects &amp; events</span>
+          <h2>What we've been <mark>up to</mark></h2>
+        </div>
+        <p>Community drives, skill-building sessions and fellowship nights from our club year.</p>
+      </div>
+      <div class="project-grid" data-list="projects"></div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="section gallery">
+    <div class="container section-head">
+      <div>
+        <span class="tag">Gallery</span>
+        <h2>Moments from the <span class="lime">club year</span></h2>
+      </div>
+      <p class="swipe-hint">Swipe or drag <span aria-hidden="true">→</span></p>
+    </div>
+    <div class="gallery-track" data-list="gallery" tabindex="0" role="region" aria-label="Photo gallery, scrolls sideways"></div>
+  </section>
+
+  <!-- TEAM -->
+  <section id="team" class="section team">
+    <div class="container">
+      <div class="section-head center">
+        <span class="tag">Our team, <span data-club="rotaryYear"></span></span>
+        <h2>The people <mark>behind the club</mark></h2>
+        <p>The core team and board steering Thane Greenspans this Rotary year.</p>
+      </div>
+
+      <h3 class="team-title">Core team</h3>
+      <div class="people people-core" data-list="coreTeam"></div>
+
+      <h3 class="team-title team-title-alt">Board of Directors</h3>
+      <div class="people people-board" data-list="board"></div>
+
+      <div class="members-block reveal" data-members-block>
+        <h3>Our members <span class="count" data-hide-empty><span data-count="members"></span></span></h3>
+        <ul class="member-grid" data-list="members"></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section id="join" class="section join">
+    <div class="container join-grid">
+      <div class="reveal">
+        <span class="tag">Join us</span>
+        <h2>Make a difference. <mark>Make friends</mark> doing it.</h2>
+        <p class="join-lead">If you're 18 or older and want to give back to Thane, learn new skills and meet people who care, there's a seat for you at our next meeting.</p>
+        <ul class="join-points">
+          <li>Lead real projects, from idea to impact</li>
+          <li>Workshops, networking and district-wide events</li>
+          <li>Friends across District 3142 and the global Rotaract family</li>
+        </ul>
+      </div>
+      <div class="join-card reveal">
+        <h3>Ready to join?</h3>
+        <p>Fill in our contact form and we'll get back to you with everything you need, including when our next meeting is.</p>
+        <a class="btn btn-lime btn-block" data-href="contactForm" target="_blank" rel="noopener">Fill the contact form</a>
+        <a class="btn btn-white btn-block" data-href="email">Email us</a>
+        <a class="btn btn-white btn-block" data-href="whatsapp" data-optional target="_blank" rel="noopener">Chat with us on WhatsApp</a>
+        <small>Open to everyone aged 18+</small>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- CONTACT / FOOTER -->
+<footer id="contact" class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a href="#top" class="brand" aria-label="Back to top">
+        <img class="footer-logo" src="images/logo-white.png" width="809" height="389" alt="Rotaract Club of Thane Greenspans" loading="lazy">
+      </a>
+      <p>A Rotaract club in Rotaract District 3142, sponsored by <span data-club="sponsor"></span>.</p>
+    </div>
+    <div>
+      <h3>Meet us</h3>
+      <ul class="contact-list">
+        <li data-club="meetings"></li>
+        <li data-club="venue"></li>
+        <li><a data-href="map" target="_blank" rel="noopener">Open in Google Maps →</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Reach us</h3>
+      <ul class="contact-list">
+        <li><a data-href="email" data-club="email"></a></li>
+        <li><a data-href="phone" data-club="phone"></a></li>
+        <li><a data-href="contactForm" target="_blank" rel="noopener">Contact form →</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Follow us</h3>
+      <div class="socials" data-list="social"></div>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>© <span data-year></span> Rotaract Club of Thane Greenspans</p>
+    <p class="credit">Created by <strong>Rtr. Ayush Jain</strong></p>
+    <a href="#top">Back to top ↑</a>
+  </div>
+</footer>
+
+<dialog class="lightbox" aria-label="Photo">
+  <button class="lb-close" type="button" aria-label="Close photo">×</button>
+  <figure><img src="" alt=""><figcaption></figcaption></figure>
+</dialog>
+</body>
+</html>
