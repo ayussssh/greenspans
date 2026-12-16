@@ -5,11 +5,12 @@
   - Leave a value as "" and the site shows "To be added" in its place.
   - Dates: write them as "YYYY-MM-DD" (e.g. "2026-08-15"); the site shows 15/08/2026.
   - Images: put the files in images/ and write the path, e.g. "images/board/president.jpg".
-    Keep them small: hero about 1600 px wide, board photos about 600 px square,
+    Keep them small: hero slides 1200 x 900 px (plus a -640 copy), team photos about 480 px square,
     project and gallery photos about 1000 px wide, saved as .jpg or .webp.
 */
 window.CLUB = {
   rotaryYear: "2026–27",
+  namePrefix: "Rtr.",   // shown before every member's name on the site ("Rtr. Rishi Kotak"); write names below without it
 
   // About the club
   chartered: "2021-08-15",   // YYYY-MM-DD; shown as "15/08/2021 · 5 years ago" (the years update by themselves)
@@ -31,12 +32,40 @@ window.CLUB = {
   },
 
   // Images (the logo is images/logo-black.png and images/logo-white.png, used directly in index.html)
-  heroImage: "images/hero-1200.jpg",   // club group photo, landscape; needs a -640 copy next to it (currently the big group on the turf)
+  // Hero slideshow: landscape 4:3 photos, each with a -640 copy next to it. The first one loads first; the rest
+  // fade in every few seconds. alt = what's in the photo, for screen readers.
+  heroImages: [
+    { src: "images/hero-1-1200.jpg", alt: "Club members dressed up for an evening event under a Be New Be You banner" },
+    { src: "images/hero-2-1200.jpg", alt: "Members and volunteers at a beach clean-up" },
+    { src: "images/hero-3-1200.jpg", alt: "Members with a group of children holding certificates" },
+    { src: "images/hero-4-1200.jpg", alt: "Members on a club outing at an arcade" },
+  ],
+
+  // Numbers in the band under the hero, written the way they should show ("30+", "1,000+").
+  // "{years}" is filled in with the years since the charter date. Delete a line to drop that number.
+  stats: [
+    { value: "50+", label: "Members" },
+    { value: "200+", label: "Projects & events" },
+    { value: "1,000+", label: "Lives impacted" },
+    { value: "{years}", label: "Years of service" },
+  ],
+
+  // Avenues of service, shown as an expandable list in About. lead = who runs it this year.
+  avenues: [
+    { name: "Community Service", lead: "Rtr. Saumya Savla, with Rtr. Pratyush Sawant (Jt.)", blurb: "Hands-on projects for the people of Thane, from blood donation camps to festivals celebrated with the community." },
+    { name: "Club Service", lead: "Rtr. Aliza Khan", blurb: "Socials, outings and celebrations that keep the club close-knit and make new members feel at home." },
+    { name: "Career Development", lead: "Rtr. Pratyush Sawant", blurb: "Workshops and talks that build skills for work and life, like our Zero to Hero session on starting up with AI." },
+    { name: "International Service", lead: "Rtr. Kartik Sharma", blurb: "Links with Rotaract clubs around the world: twin-club projects, exchanges and global causes." },
+    { name: "Partners in Service", lead: "Rtr. Saloni Limaye", blurb: "Working hand in hand with the wider Rotary family, from our Rotary club to Interact and other Rotaract clubs." },
+    { name: "Sports", lead: "Rtr. Asmit Sule", blurb: "Turf games, tournaments and inter-club matches. Come for the game, stay for the people." },
+    { name: "Public Image", lead: "Rtr. Asmit Sule (PR & Marketing), Rtr. Trisha Bhattacharyee (Editorial), Rtr. Garima Sharma (Social Media), Rtr. Tanvi Chitre (Digital Communication)", blurb: "Telling the club's story: public relations, editorial, social media and digital communication." },
+  ],
 
   // Core team, shown in this order. Whoever has role "President" also shows in "Club at a glance".
-  // Add a photo by writing its path, e.g. photo: "images/team/rishi-kotak.jpg"
+  // Add a photo by writing its path, e.g. photo: "images/team/rishi-kotak.jpg". photoLarge (optional) is a taller
+  // portrait used for the president's big card.
   coreTeam: [
-    { name: "Rishi Kotak", role: "President", photo: "images/team/rishi-kotak.jpg" },
+    { name: "Rishi Kotak", role: "President", photo: "images/team/rishi-kotak.jpg", photoLarge: "images/team/rishi-kotak-tall.jpg" },
     { name: "Yash Surve", role: "Vice President", photo: "images/team/yash-surve.jpg" },
     { name: "Saloni Limaye", role: "Secretary", photo: "images/team/saloni-limaye.jpg" },
     { name: "Kanak Gupte", role: "Training, Revival and Sustenance Chair", photo: "images/team/kanak-gupte.jpg" },
@@ -52,7 +81,7 @@ window.CLUB = {
     { name: "Trisha Bhattacharyee", role: "Editorial Director", photo: "" },
     { name: "Asmit Sule", role: "Public Relations & Marketing and Sports", photo: "" },
     { name: "Kartik Sharma", role: "International Service Director", photo: "images/team/kartik-sharma.jpg" },
-    { name: "Saloni Limaye", role: "Partner in Service", photo: "images/team/saloni-limaye.jpg" },
+    { name: "Saloni Limaye", role: "Partners in Service", photo: "images/team/saloni-limaye.jpg" },
     { name: "Garima Sharma", role: "Social Media Director", photo: "images/team/garima-sharma.jpg" },
     { name: "Tanvi Chitre", role: "Digital Communication", photo: "images/team/tanvi-chitre.jpg" },
     { name: "Aliza Khan", role: "Club Service", photo: "images/team/aliza-khan.jpg" },
@@ -85,6 +114,7 @@ window.CLUB = {
   // Photo gallery, shown in this order. src = small copy (polaroid), full = large copy (opens on tap),
   // alt = what's in the photo (for screen readers), caption = optional text under the polaroid.
   gallery: [
+    { src: "images/gallery/extra-1-900.jpg", full: "images/gallery/extra-1-1600.jpg", alt: "Members together at a neon-lit café", caption: "" },
     { src: "images/gallery/moment-1-900.jpg", full: "images/gallery/moment-1-1600.jpg", alt: "A big group of members and friends on a sports turf", caption: "" },
     { src: "images/gallery/moment-2-900.jpg", full: "images/gallery/moment-2-1600.jpg", alt: "Members and volunteers at a beach clean-up", caption: "" },
     { src: "images/gallery/moment-3-900.jpg", full: "images/gallery/moment-3-1600.jpg", alt: "Members with children holding certificates", caption: "" },
@@ -105,5 +135,7 @@ window.CLUB = {
     { src: "images/gallery/seva-setu-900.jpg", full: "images/gallery/seva-setu-1600.jpg", alt: "Seva Setu", caption: "Seva Setu" },
     { src: "images/gallery/explore-3142-900.jpg", full: "images/gallery/explore-3142-1600.jpg", alt: "Explore 3142", caption: "Explore 3142" },
     { src: "images/gallery/unplugged-900.jpg", full: "images/gallery/unplugged-1600.jpg", alt: "Unplugged", caption: "Unplugged" },
+    { src: "images/gallery/extra-2-900.jpg", full: "images/gallery/extra-2-1600.jpg", alt: "Four members in helmets and riding gloves", caption: "" },
+    { src: "images/gallery/extra-3-900.jpg", full: "images/gallery/extra-3-1600.jpg", alt: "Members with police officers outside Rabodi Police Station", caption: "" },
   ],
 };

@@ -28,6 +28,7 @@
         <img class="brand-logo" src="images/logo-black.png" width="809" height="389" alt="Rotaract Club of Thane Greenspans">
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><span></span><span></span><span></span></button>
+      <span class="scroll-progress" aria-hidden="true"></span>
       <nav id="nav" class="nav" aria-label="Main">
         <a href="#about">About</a>
         <a href="#projects">Projects</a>
@@ -46,19 +47,34 @@
     <div class="container hero-grid">
       <div class="hero-panel">
         <span class="sticker">Rotaract District 3142</span>
-        <h1 id="hero-title"><span class="h1-small">Rotaract Club of</span> Thane <span class="lime">Greenspans</span></h1>
+        <h1 id="hero-title"><span class="h1-small">Rotaract Club of</span> Thane <span class="lime" data-split>Greenspans</span></h1>
         <p class="hero-lead">Young people serving the city we call home, one project and one friendship at a time.</p>
         <div class="hero-cta">
           <a class="btn btn-lime" href="#join">Join the club</a>
           <a class="btn btn-white" href="#projects">See our work</a>
         </div>
+        <p class="drag-hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 13V5.5a1.5 1.5 0 0 1 3 0V12"/><path d="M11 11.5v-2a1.5 1.5 0 0 1 3 0V12"/><path d="M14 10.5a1.5 1.5 0 0 1 3 0V12"/><path d="M17 11.5a1.5 1.5 0 0 1 3 0V16a6 6 0 0 1-6 6h-2a6 6 0 0 1-5-2.7L4.3 15a1.5 1.5 0 0 1 2.4-1.8L8 15"/></svg>psst… the stickers are draggable. Throw them around!</p>
       </div>
       <figure class="hero-photo">
         <div class="hero-frame" data-hero></div>
+        <div class="hero-dots" data-hero-dots role="group" aria-label="Choose a photo" hidden></div>
         <span class="sticker sticker-white s-place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Thane, Maharashtra</span>
         <span class="sticker sticker-round s-year"><small>Club year</small><span data-club="rotaryYear"></span></span>
       </figure>
     </div>
+    <span class="sticker sticker-ink float-sticker fs-1" aria-hidden="true">#Greenspans</span>
+    <span class="sticker sticker-mint sticker-round float-sticker fs-2" aria-hidden="true" data-est><small>Est.</small><span></span></span>
+    <span class="sticker sticker-white float-sticker fs-3" aria-hidden="true">18+ welcome ✦</span>
+  </section>
+
+  <div class="ribbons ribbons-x" aria-hidden="true">
+    <div class="ribbon ribbon-lime"><div class="ribbon-track" data-ribbon="SHOW UP ✦ PITCH IN ✦ GROW ✦ THANE GREENSPANS ✦"><span>SHOW UP ✦ PITCH IN ✦ GROW ✦ THANE GREENSPANS ✦</span></div></div>
+    <div class="ribbon ribbon-ink is-reverse"><div class="ribbon-track" data-ribbon="ROTARACT DISTRICT 3142 ✦ WEEKENDS = CLUB TIME ✦ CHAI & CATCH-UP ✦"><span>ROTARACT DISTRICT 3142 ✦ WEEKENDS = CLUB TIME ✦ CHAI & CATCH-UP ✦</span></div></div>
+  </div>
+
+  <!-- STATS -->
+  <section class="stats-band" aria-label="The club in numbers" data-stats-band>
+    <div class="container stats-grid" data-list="stats"></div>
   </section>
 
   <!-- ABOUT -->
@@ -93,22 +109,13 @@
         </aside>
       </div>
 
-      <div class="notes">
-        <article class="note reveal">
-          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.2a5 5 0 0 1 5 4.8"/></svg></span>
-          <h3>Show up</h3>
-          <p>Meetings, socials and sports with people who quickly become friends.</p>
-        </article>
-        <article class="note reveal">
-          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></span>
-          <h3>Pitch in</h3>
-          <p>Hands-on projects for the people and places of Thane.</p>
-        </article>
-        <article class="note reveal">
-          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V11"/><path d="M12 11C12 7 9 4.5 4.5 4.5 4.5 9 7.5 11 12 11z"/><path d="M12 14c0-3.5 2.6-6 7.5-6 0 4-2.8 6-7.5 6z"/></svg></span>
-          <h3>Grow</h3>
-          <p>Run an event, chair a project, take a board role. Learn by doing.</p>
-        </article>
+      <div class="avenues-block" data-avenues-block>
+        <div class="avenues-intro reveal">
+          <span class="tag">Avenues of service</span>
+          <h3 class="avenues-title">How we <mark>serve</mark></h3>
+          <p>Like every Rotaract club, we work across a set of avenues of service. Each one has someone on our board who plans its projects for the year. Tap an avenue to see what it covers.</p>
+        </div>
+        <div class="avenues reveal" data-list="avenues"></div>
       </div>
     </div>
   </section>
@@ -121,10 +128,16 @@
           <span class="tag">Projects &amp; events</span>
           <h2>What we've been <mark>up to</mark></h2>
         </div>
-        <p>Community drives, skill-building sessions and fellowship nights from our club year.</p>
+        <div class="head-side">
+          <p>Community drives, skill-building sessions and fellowship nights from our club year.</p>
+          <div class="car-arrows" data-arrows>
+            <button type="button" class="car-btn" data-dir="-1" aria-label="Previous projects">←</button>
+            <button type="button" class="car-btn" data-dir="1" aria-label="More projects">→</button>
+          </div>
+        </div>
       </div>
-      <div class="project-grid" data-list="projects"></div>
     </div>
+    <div class="project-track reveal" data-list="projects" tabindex="0" role="region" aria-label="Projects, scrolls sideways"></div>
   </section>
 
   <!-- GALLERY -->
@@ -139,6 +152,10 @@
     <div class="gallery-track" data-list="gallery" tabindex="0" role="region" aria-label="Photo gallery, scrolls sideways"></div>
   </section>
 
+  <div class="ribbons" aria-hidden="true">
+    <div class="ribbon ribbon-white"><div class="ribbon-track" data-ribbon="MEET THE CREW ✦ RTR. FAM ✦ THANE GREENSPANS ✦"><span>MEET THE CREW ✦ RTR. FAM ✦ THANE GREENSPANS ✦</span></div></div>
+  </div>
+
   <!-- TEAM -->
   <section id="team" class="section team">
     <div class="container">
@@ -149,7 +166,7 @@
       </div>
 
       <h3 class="team-title">Core team</h3>
-      <div class="people people-core" data-list="coreTeam"></div>
+      <div class="people-core" data-list="coreTeam"></div>
 
       <h3 class="team-title team-title-alt">Board of Directors</h3>
       <div class="people people-board" data-list="board"></div>
@@ -160,6 +177,10 @@
       </div>
     </div>
   </section>
+
+  <div class="ribbons" aria-hidden="true">
+    <div class="ribbon ribbon-ink is-reverse"><div class="ribbon-track" data-ribbon="JOIN THE CLUB ✦ 18+ WELCOME ✦ SAY HI ✦"><span>JOIN THE CLUB ✦ 18+ WELCOME ✦ SAY HI ✦</span></div></div>
+  </div>
 
   <!-- JOIN -->
   <section id="join" class="section join">
@@ -205,15 +226,7 @@
     </div>
     <div>
       <h3>Reach us</h3>
-      <ul class="contact-list">
-        <li><a data-href="email" data-club="email"></a></li>
-        <li><a data-href="phone" data-club="phone"></a></li>
-        <li><a data-href="contactForm" target="_blank" rel="noopener">Contact form →</a></li>
-      </ul>
-    </div>
-    <div>
-      <h3>Follow us</h3>
-      <div class="socials" data-list="social"></div>
+      <div class="reach" data-list="reach"></div>
     </div>
   </div>
   <div class="container footer-bottom">
@@ -226,6 +239,34 @@
 <dialog class="lightbox" aria-label="Photo">
   <button class="lb-close" type="button" aria-label="Close photo">×</button>
   <figure><img src="" alt=""><figcaption></figcaption></figure>
+  <div class="lb-nav">
+    <button type="button" class="car-btn" data-step="-1" aria-label="Previous photo">←</button>
+    <span class="lb-count" aria-live="polite"></span>
+    <button type="button" class="car-btn" data-step="1" aria-label="Next photo">→</button>
+  </div>
 </dialog>
+
+<dialog class="project-modal" aria-labelledby="pm-title">
+  <button class="pm-close" type="button" aria-label="Close">×</button>
+  <div class="pm-card">
+    <div class="pm-media"></div>
+    <div class="pm-body">
+      <p class="project-meta pm-meta"></p>
+      <h3 id="pm-title"></h3>
+      <p class="pm-blurb"></p>
+      <a class="btn btn-lime pm-link" target="_blank" rel="noopener">Read more <span aria-hidden="true">→</span></a>
+      <div class="pm-nav">
+        <button type="button" class="car-btn" data-step="-1" aria-label="Previous project">←</button>
+        <span class="pm-count" aria-live="polite"></span>
+        <button type="button" class="car-btn" data-step="1" aria-label="Next project">→</button>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<a class="wa-float" data-href="whatsapp" data-optional target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.3a8.6 8.6 0 1 1 3.2 3.1z"/><path d="M9.2 8.3c-.4.9-.2 2.3 1 3.7 1.2 1.4 2.6 2.1 3.6 1.9l.9-1.2-1.6-1-.8.6c-.6-.3-1.3-1-1.6-1.6l.6-.8-1-1.6z" fill="currentColor" stroke-width="1.2"/></svg>
+  <span>Chat with us</span>
+</a>
 </body>
 </html>

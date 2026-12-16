@@ -4,13 +4,14 @@ Single-page club website. Plain HTML, CSS and JS: no build step, no dependencies
 
 ## Updating the site
 
-Almost everything you'll change lives in **`data.js`**: contact links, meeting details, core team, board,
-members, projects and gallery. Edit it, save, refresh the page.
+Almost everything you'll change lives in **`data.js`**: contact links, meeting details, hero slideshow photos,
+the numbers in the stats band, avenues of service, core team, board, members, projects and gallery.
+Edit it, save, refresh the page.
 
 - Leave a value as `""` and the site shows *To be added* in its place.
 - Dates go in as `YYYY-MM-DD` and show as `DD/MM/YYYY`. Projects with a future date get an *Upcoming* badge.
 - Photos go in `images/` (e.g. `images/team/rishi-kotak.jpg`); write that path in `data.js`.
-  Keep them small: hero ~1600 px wide, team photos ~600 px square, project/gallery photos ~1000 px wide.
+  Keep them small: hero slides 1200 × 900 px (plus a `-640` copy), team photos ~480 px square, project/gallery photos ~1000 px wide.
 
 The About, Join and section texts are in `index.html`; colours and layout are in `styles.css`.
 
