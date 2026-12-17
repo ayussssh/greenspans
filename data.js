@@ -4,7 +4,7 @@
 
   - Leave a value as "" and the site shows "To be added" in its place.
   - Dates: write them as "YYYY-MM-DD" (e.g. "2026-08-15"); the site shows 15/08/2026.
-  - Images: put the files in images/ and write the path, e.g. "images/board/president.jpg".
+  - Images: put the files in images/ and write the path, e.g. "images/members/rishi-kotak.jpg".
     Keep them small: hero slides 1200 x 900 px (plus a -640 copy), team photos about 480 px square,
     project and gallery photos about 1000 px wide, saved as .jpg or .webp.
 */
@@ -31,14 +31,14 @@ window.CLUB = {
     youtube: "",
   },
 
-  // Images (the logo is images/logo-black.png and images/logo-white.png, used directly in index.html)
+  // Images (the logo is images/brand/logo-black.png and images/brand/logo-white.png, used directly in index.html)
   // Hero slideshow: landscape 4:3 photos, each with a -640 copy next to it. The first one loads first; the rest
   // fade in every few seconds. alt = what's in the photo, for screen readers.
   heroImages: [
-    { src: "images/hero-1-1200.jpg", alt: "Club members dressed up for an evening event under a Be New Be You banner" },
-    { src: "images/hero-2-1200.jpg", alt: "Members and volunteers at a beach clean-up" },
-    { src: "images/hero-3-1200.jpg", alt: "Members with a group of children holding certificates" },
-    { src: "images/hero-4-1200.jpg", alt: "Members on a club outing at an arcade" },
+    { src: "images/hero/be-new-be-you-night-1200.jpg", alt: "Club members dressed up for an evening event under a Be New Be You banner" },
+    { src: "images/hero/beach-clean-up-1200.jpg", alt: "Members and volunteers at a beach clean-up" },
+    { src: "images/hero/children-certificates-1200.jpg", alt: "Members with a group of children holding certificates" },
+    { src: "images/hero/arcade-outing-1200.jpg", alt: "Members on a club outing at an arcade" },
   ],
 
   // Numbers in the band under the hero, written the way they should show ("30+", "1,000+").
@@ -62,29 +62,29 @@ window.CLUB = {
   ],
 
   // Core team, shown in this order. Whoever has role "President" also shows in "Club at a glance".
-  // Add a photo by writing its path, e.g. photo: "images/team/rishi-kotak.jpg". photoLarge (optional) is a taller
+  // Add a photo by writing its path, e.g. photo: "images/members/rishi-kotak.jpg". photoLarge (optional) is a taller
   // portrait used for the president's big card.
   coreTeam: [
-    { name: "Rishi Kotak", role: "President", photo: "images/team/rishi-kotak.jpg", photoLarge: "images/team/rishi-kotak-tall.jpg" },
-    { name: "Yash Surve", role: "Vice President", photo: "images/team/yash-surve.jpg" },
-    { name: "Saloni Limaye", role: "Secretary", photo: "images/team/saloni-limaye.jpg" },
-    { name: "Kanak Gupte", role: "Training, Revival and Sustenance Chair", photo: "images/team/kanak-gupte.jpg" },
-    { name: "Heet Jain", role: "Finance Chair", photo: "images/team/heet-jain.jpg" },
-    { name: "Shrey Panchamia", role: "Sergeant-at-Arms", photo: "images/team/shrey-panchamia.jpg" },
-    { name: "Ayush Jain", role: "Club Mentor", photo: "images/team/ayush-jain.jpg" },
+    { name: "Rishi Kotak", role: "President", photo: "images/members/rishi-kotak.jpg", photoLarge: "images/members/rishi-kotak-tall.jpg" },
+    { name: "Yash Surve", role: "Vice President", photo: "images/members/yash-surve.jpg" },
+    { name: "Saloni Limaye", role: "Secretary", photo: "images/members/saloni-limaye.jpg" },
+    { name: "Kanak Gupte", role: "Training, Revival and Sustenance Chair", photo: "images/members/kanak-gupte.jpg" },
+    { name: "Heet Jain", role: "Finance Chair", photo: "images/members/heet-jain.jpg" },
+    { name: "Shrey Panchamia", role: "Sergeant-at-Arms", photo: "images/members/shrey-panchamia.jpg" },
+    { name: "Ayush Jain", role: "Club Mentor", photo: "images/members/ayush-jain.jpg" },
   ],
 
   // Board of Directors, shown in this order.
   board: [
-    { name: "Saumya Savla", role: "Community Service", photo: "images/team/saumya-savla.jpg" },
-    { name: "Pratyush Sawant", role: "Career Development & Jt. Community Service", photo: "images/team/pratyush-sawant.jpg" },
-    { name: "Trisha Bhattacharyee", role: "Editorial Director", photo: "" },
-    { name: "Asmit Sule", role: "Public Relations & Marketing and Sports", photo: "" },
-    { name: "Kartik Sharma", role: "International Service Director", photo: "images/team/kartik-sharma.jpg" },
-    { name: "Saloni Limaye", role: "Partners in Service", photo: "images/team/saloni-limaye.jpg" },
-    { name: "Garima Sharma", role: "Social Media Director", photo: "images/team/garima-sharma.jpg" },
-    { name: "Tanvi Chitre", role: "Digital Communication", photo: "images/team/tanvi-chitre.jpg" },
-    { name: "Aliza Khan", role: "Club Service", photo: "images/team/aliza-khan.jpg" },
+    { name: "Saumya Savla", role: "Community Service", photo: "images/members/saumya-savla.jpg" },
+    { name: "Pratyush Sawant", role: "Career Development & Jt. Community Service", photo: "images/members/pratyush-sawant.jpg" },
+    { name: "Trisha Bhattacharyee", role: "Editorial Director", photo: "images/members/trisha-bhattacharyee.jpg" },
+    { name: "Asmit Sule", role: "Public Relations & Marketing and Sports", photo: "images/members/asmit-sule.jpg" },
+    { name: "Kartik Sharma", role: "International Service Director", photo: "images/members/kartik-sharma.jpg" },
+    { name: "Saloni Limaye", role: "Partners in Service", photo: "images/members/saloni-limaye.jpg" },
+    { name: "Garima Sharma", role: "Social Media Director", photo: "images/members/garima-sharma.jpg" },
+    { name: "Tanvi Chitre", role: "Digital Communication", photo: "images/members/tanvi-chitre.jpg" },
+    { name: "Aliza Khan", role: "Club Service", photo: "images/members/aliza-khan.jpg" },
   ],
 
   // Other members (not on the core team or board): just names, in any order (the site sorts them A–Z).
@@ -114,15 +114,15 @@ window.CLUB = {
   // Photo gallery, shown in this order. src = small copy (polaroid), full = large copy (opens on tap),
   // alt = what's in the photo (for screen readers), caption = optional text under the polaroid.
   gallery: [
-    { src: "images/gallery/extra-1-900.jpg", full: "images/gallery/extra-1-1600.jpg", alt: "Members together at a neon-lit café", caption: "" },
-    { src: "images/gallery/moment-1-900.jpg", full: "images/gallery/moment-1-1600.jpg", alt: "A big group of members and friends on a sports turf", caption: "" },
-    { src: "images/gallery/moment-2-900.jpg", full: "images/gallery/moment-2-1600.jpg", alt: "Members and volunteers at a beach clean-up", caption: "" },
-    { src: "images/gallery/moment-3-900.jpg", full: "images/gallery/moment-3-1600.jpg", alt: "Members with children holding certificates", caption: "" },
-    { src: "images/gallery/moment-4-900.jpg", full: "images/gallery/moment-4-1600.jpg", alt: "Members on a club outing at an arcade", caption: "" },
-    { src: "images/gallery/moment-5-900.jpg", full: "images/gallery/moment-5-1600.jpg", alt: "Members with traffic police officers", caption: "" },
-    { src: "images/gallery/moment-6-900.jpg", full: "images/gallery/moment-6-1600.jpg", alt: "Members gathered indoors with bags of supplies", caption: "" },
-    { src: "images/gallery/moment-7-900.jpg", full: "images/gallery/moment-7-1600.jpg", alt: "Members at an evening event in front of a flower wall", caption: "" },
-    { src: "images/gallery/moment-8-900.jpg", full: "images/gallery/moment-8-1600.jpg", alt: "Members by the sea", caption: "" },
+    { src: "images/gallery/neon-cafe-hangout-900.jpg", full: "images/gallery/neon-cafe-hangout-1600.jpg", alt: "Members together at a neon-lit café", caption: "" },
+    { src: "images/gallery/turf-meetup-900.jpg", full: "images/gallery/turf-meetup-1600.jpg", alt: "A big group of members and friends on a sports turf", caption: "" },
+    { src: "images/gallery/beach-clean-up-900.jpg", full: "images/gallery/beach-clean-up-1600.jpg", alt: "Members and volunteers at a beach clean-up", caption: "" },
+    { src: "images/gallery/children-certificates-900.jpg", full: "images/gallery/children-certificates-1600.jpg", alt: "Members with children holding certificates", caption: "" },
+    { src: "images/gallery/arcade-outing-900.jpg", full: "images/gallery/arcade-outing-1600.jpg", alt: "Members on a club outing at an arcade", caption: "" },
+    { src: "images/gallery/traffic-police-visit-900.jpg", full: "images/gallery/traffic-police-visit-1600.jpg", alt: "Members with traffic police officers", caption: "" },
+    { src: "images/gallery/supplies-drive-900.jpg", full: "images/gallery/supplies-drive-1600.jpg", alt: "Members gathered indoors with bags of supplies", caption: "" },
+    { src: "images/gallery/flower-wall-evening-900.jpg", full: "images/gallery/flower-wall-evening-1600.jpg", alt: "Members at an evening event in front of a flower wall", caption: "" },
+    { src: "images/gallery/by-the-sea-900.jpg", full: "images/gallery/by-the-sea-1600.jpg", alt: "Members by the sea", caption: "" },
     { src: "images/gallery/aloha-installation-900.jpg", full: "images/gallery/aloha-installation-1600.jpg", alt: "Aloha – Installation", caption: "Aloha – Installation" },
     { src: "images/gallery/scatterball-showdown-900.jpg", full: "images/gallery/scatterball-showdown-1600.jpg", alt: "Scatterball Showdown", caption: "Scatterball Showdown" },
     { src: "images/gallery/petal-of-togetherness-900.jpg", full: "images/gallery/petal-of-togetherness-1600.jpg", alt: "Petal of Togetherness", caption: "Petal of Togetherness" },
@@ -135,7 +135,7 @@ window.CLUB = {
     { src: "images/gallery/seva-setu-900.jpg", full: "images/gallery/seva-setu-1600.jpg", alt: "Seva Setu", caption: "Seva Setu" },
     { src: "images/gallery/explore-3142-900.jpg", full: "images/gallery/explore-3142-1600.jpg", alt: "Explore 3142", caption: "Explore 3142" },
     { src: "images/gallery/unplugged-900.jpg", full: "images/gallery/unplugged-1600.jpg", alt: "Unplugged", caption: "Unplugged" },
-    { src: "images/gallery/extra-2-900.jpg", full: "images/gallery/extra-2-1600.jpg", alt: "Four members in helmets and riding gloves", caption: "" },
-    { src: "images/gallery/extra-3-900.jpg", full: "images/gallery/extra-3-1600.jpg", alt: "Members with police officers outside Rabodi Police Station", caption: "" },
+    { src: "images/gallery/helmet-ride-900.jpg", full: "images/gallery/helmet-ride-1600.jpg", alt: "Four members in helmets and riding gloves", caption: "" },
+    { src: "images/gallery/rabodi-police-station-900.jpg", full: "images/gallery/rabodi-police-station-1600.jpg", alt: "Members with police officers outside Rabodi Police Station", caption: "" },
   ],
 };
