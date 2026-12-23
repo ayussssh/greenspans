@@ -39,7 +39,7 @@
     const w = String(name || "").trim().split(/\s+/).filter(Boolean);
     return w.length ? (w[0][0] + (w.length > 1 ? w[w.length - 1][0] : "")).toUpperCase() : "";
   };
-  // Images named *-1200.jpg have a *-640.jpg copy, and *-1600.jpg a *-900.jpg copy: offer both and let the browser pick.
+  // Images named *-1200.jpg have a *-640.jpg copy and *-1600.jpg a *-900.jpg copy: offer both and let the browser pick.
   const VARIANTS = { 1200: [640, 1200], 1600: [900, 1600] };
   const srcset = (src) => {
     const m = /-(1200|1600)\.(jpe?g|webp)$/i.exec(src || "");
